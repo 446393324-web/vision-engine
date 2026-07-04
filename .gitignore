@@ -1,0 +1,8 @@
+﻿node_modules/
+target/
+dist/
+.cache/
+release/
+*.log
+package-lock.json
+src-tauri/updater_private_key.b64

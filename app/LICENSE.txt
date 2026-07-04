@@ -1,0 +1,13 @@
+Vision Engine - AI Video & Image Generation Studio
+Copyright (c) 2025
+
+This software is provided as-is for personal and commercial use.
+
+THIRD-PARTY COMPONENTS:
+- React (MIT License)
+- Electron (MIT License)
+- Express (MIT License)
+- Tailwind CSS (MIT License)
+- shadcn/ui (MIT License)
+
+For full license texts of third-party components, see their respective repositories.
